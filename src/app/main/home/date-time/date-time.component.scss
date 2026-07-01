@@ -1,7 +1,51 @@
-:host {
-  display: block;
-  .date-time-container {
-    // REMOVE WHEN FINISHING LAYOUT STYLES
-    border: 1px solid black;
+.date-time-container {
+  display: flex;
+  background-color: #E0F7F5;
+  flex-direction: column;
+  justify-content: center;
+  display: inline-flex;
+  color: #2DBDB1;
+
+
+
+
+
+
+  text-align: right;
+  
+  .time {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    .hour-minutes {
+      font-size: 56px;
+    }
+  
+    .period-seconds-column {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: flex-end;
+      height: 56px;
+      width: 32px;
+      
+      .period {
+        font-size: 14px;
+      }
+      
+      .seconds {
+        color: #2DBDB1;
+        font-size: 14px;
+
+        letter-spacing: 3px;
+      }
+    }
+  }
+  
+  .date {
+    color: #4B5853;
+    font-size: 18px;
+    margin-top: 8px;
   }
 }

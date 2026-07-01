@@ -5,6 +5,8 @@ import { AuthStore } from 'src/app/core/store/auth/auth.store';
 import { BatchWriteService, BATCH_WRITE_SERVICE } from 'src/app/core/store/batch-write.service';
 import { NavbarComponent } from 'src/app/shared/navbar/navbar.component';
 
+import { DateTimeComponent } from 'src/app/main/home/date-time/date-time.component'; 
+
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
@@ -14,8 +16,10 @@ import { NavbarComponent } from 'src/app/shared/navbar/navbar.component';
   animations: HomeAnimations,
   imports: [
     NavbarComponent,
+    DateTimeComponent,
   ]
 })
+  
 export class HomeComponent implements OnInit {
   authStore = inject(AuthStore);
   
